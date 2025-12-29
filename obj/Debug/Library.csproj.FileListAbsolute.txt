@@ -1,0 +1,205 @@
+D:\Projects\VS 2022\Library\obj\Debug\Library.csproj.AssemblyReference.cache
+D:\Projects\VS 2022\Library\obj\Debug\Windows\EditBook.baml
+D:\Projects\VS 2022\Library\obj\Debug\Windows\EditBook.g.cs
+D:\Projects\VS 2022\Library\obj\Debug\Windows\MainWindow.g.cs
+D:\Projects\VS 2022\Library\obj\Debug\App.g.cs
+D:\Projects\VS 2022\Library\obj\Debug\Library_MarkupCompile.cache
+D:\Projects\VS 2022\Library\obj\Debug\Library_MarkupCompile.lref
+D:\Projects\VS 2022\Library\bin\Debug\Library.exe.config
+D:\Projects\VS 2022\Library\bin\Debug\Library.exe
+D:\Projects\VS 2022\Library\bin\Debug\Library.pdb
+D:\Projects\VS 2022\Library\bin\Debug\EntityFramework.dll
+D:\Projects\VS 2022\Library\bin\Debug\EntityFramework.SqlServer.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Data.SqlClient.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Logging.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Options.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Primitives.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Identity.Client.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Logging.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\VS 2022\Library\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Buffers.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Collections.Immutable.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Memory.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Numerics.Vectors.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projects\VS 2022\Library\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Projects\VS 2022\Library\bin\Debug\EntityFramework.xml
+D:\Projects\VS 2022\Library\bin\Debug\EntityFramework.SqlServer.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Data.SqlClient.pdb
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Data.SqlClient.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Logging.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Options.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Extensions.Primitives.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.Identity.Client.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Logging.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+D:\Projects\VS 2022\Library\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+D:\Projects\VS 2022\Library\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Buffers.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Collections.Immutable.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Memory.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Numerics.Vectors.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projects\VS 2022\Library\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Projects\VS 2022\Library\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Projects\VS 2022\Library\obj\Debug\App.baml
+D:\Projects\VS 2022\Library\obj\Debug\Windows\MainWindow.baml
+D:\Projects\VS 2022\Library\obj\Debug\Library.g.resources
+D:\Projects\VS 2022\Library\obj\Debug\Library.Properties.Resources.resources
+D:\Projects\VS 2022\Library\obj\Debug\Library.csproj.GenerateResource.cache
+D:\Projects\VS 2022\Library\obj\Debug\Library.csproj.CoreCompileInputs.cache
+D:\Projects\VS 2022\Library\obj\Debug\Library.csproj.Up2Date
+D:\Projects\VS 2022\Library\obj\Debug\Library.exe
+D:\Projects\VS 2022\Library\obj\Debug\Library.pdb
+C:\aet,g\aworks\Library\obj\Debug\Library.csproj.AssemblyReference.cache
+C:\aet,g\aworks\Library\obj\Debug\Windows\EditBook.baml
+C:\aet,g\aworks\Library\obj\Debug\Windows\EditBook.g.cs
+C:\aet,g\aworks\Library\obj\Debug\Windows\MainWindow.g.cs
+C:\aet,g\aworks\Library\obj\Debug\App.g.cs
+C:\aet,g\aworks\Library\obj\Debug\Library_Content.g.cs
+C:\aet,g\aworks\Library\obj\Debug\Library_MarkupCompile.cache
+C:\aet,g\aworks\Library\obj\Debug\Library_MarkupCompile.lref
+C:\aet,g\aworks\Library\obj\Debug\Library.exe
+C:\aet,g\aworks\Library\obj\Debug\Library.pdb
+C:\aet,g\aworks\Library\bin\Debug\Library.exe.config
+C:\aet,g\aworks\Library\bin\Debug\Library.exe
+C:\aet,g\aworks\Library\bin\Debug\Library.pdb
+C:\aet,g\aworks\Library\bin\Debug\EntityFramework.SqlServer.dll
+C:\aet,g\aworks\Library\bin\Debug\EntityFramework.dll
+C:\aet,g\aworks\Library\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\ru\EntityFramework.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Data.SqlClient.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.Relational.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Caching.Abstractions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Caching.Memory.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Options.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Identity.Client.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Logging.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Protocols.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Tokens.dll
+C:\aet,g\aworks\Library\bin\Debug\Newtonsoft.Json.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Buffers.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Collections.Immutable.dll
+C:\aet,g\aworks\Library\bin\Debug\System.ComponentModel.Annotations.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\aet,g\aworks\Library\bin\Debug\System.IdentityModel.Tokens.Jwt.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Memory.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Numerics.Vectors.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\aet,g\aworks\Library\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Data.SqlClient.pdb
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Data.SqlClient.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.Abstractions.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.Relational.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.EntityFrameworkCore.SqlServer.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Caching.Abstractions.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Caching.Memory.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Configuration.Binder.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Logging.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Options.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Extensions.Primitives.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.Identity.Client.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Logging.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Protocols.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Protocols.OpenIdConnect.xml
+C:\aet,g\aworks\Library\bin\Debug\Microsoft.IdentityModel.Tokens.xml
+C:\aet,g\aworks\Library\bin\Debug\Newtonsoft.Json.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Buffers.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Collections.Immutable.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\aet,g\aworks\Library\bin\Debug\System.IdentityModel.Tokens.Jwt.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Memory.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Numerics.Vectors.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\aet,g\aworks\Library\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\aet,g\aworks\Library\bin\Debug\de\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\es\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\fr\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\it\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\ja\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\ko\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\ru\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\bin\Debug\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\aet,g\aworks\Library\obj\Debug\App.baml
+C:\aet,g\aworks\Library\obj\Debug\Windows\MainWindow.baml
+C:\aet,g\aworks\Library\obj\Debug\Library.g.resources
+C:\aet,g\aworks\Library\obj\Debug\Library.Properties.Resources.resources
+C:\aet,g\aworks\Library\obj\Debug\Library.csproj.GenerateResource.cache
+C:\aet,g\aworks\Library\obj\Debug\Library.csproj.CoreCompileInputs.cache
+C:\aet,g\aworks\Library\obj\Debug\Library.csproj.Up2Date
+C:\aet,g\aworks\Library\obj\Debug\Themes\DarkTheme.baml
+C:\aet,g\aworks\Library\obj\Debug\Themes\LightTheme.baml

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6rIg47hmzbw=",
+  "success": true,
+  "projectFilePath": "C:\\aet,g\\aworks\\Library\\Library.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\xboxy\\.nuget\\packages\\entityframework\\6.2.0\\entityframework.6.2.0.nupkg.sha512",
+    "C:\\Users\\xboxy\\.nuget\\packages\\entityframework.ru\\6.2.0\\entityframework.ru.6.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}
